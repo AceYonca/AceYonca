@@ -24,17 +24,6 @@ Security Researcher • Reverse Engineer • Web Developer
 
 ---
 
-## 📊 Most Used Languages
-
-<p align="center">
-  <img
-    height="180em"
-    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=AceYonca&layout=compact&theme=tokyonight&hide_border=true"
-  />
-</p>
-
----
-
 ## 🚀 Focus Areas
 
 ```txt
